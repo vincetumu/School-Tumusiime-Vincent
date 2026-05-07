@@ -13,7 +13,7 @@ def main():
     student2 = Student("Brian Ssekandi", 20, 62, "STU002")
     student3 = Student("Cynthia Okoth", 19, 43, "STU003")
 
-    #2Staff objects
+    #2 Staff objects
     staff1 = Staff("Tumusiime Vincent", 30, "Lecturer", "Technology")
     staff2 = Staff("Talemwa Steven", 45, "Principal", "Administration")
 
